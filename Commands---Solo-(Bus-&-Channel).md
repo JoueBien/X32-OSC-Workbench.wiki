@@ -14,7 +14,7 @@ This will respond with:
 ```
 
 # Set Solo Value
-Note there is no action command - because I guess the interns wrote this one and didn't use `/-action`.
+You have to use the stat command as there is no action command - I guess the interns wrote this one and didn't use `/-action`.
 ```
 /-stat/solosw/<id>
 [
