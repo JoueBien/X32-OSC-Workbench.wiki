@@ -1,4 +1,4 @@
-## Get
+## Get Mute Group Value
 You can get the value of a mute group button with
 ```
 /config/mute/<id>
@@ -12,7 +12,7 @@ This will respond with
   }
 ]
 ```
-## Set 
+## Set Mute Group Value
 We can set a mute group button with
 ```
 /config/mute/<id>
