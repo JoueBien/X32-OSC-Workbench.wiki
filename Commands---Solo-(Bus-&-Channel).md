@@ -1,9 +1,10 @@
 # Get Solo Value
+You can request the value of a channel/bus solo with
 ```
 /-stat/solosw/<id>
 []
 ```
-This will respond with:
+This will respond with
 ```
 [
   {
@@ -14,7 +15,7 @@ This will respond with:
 ```
 
 # Set Solo Value
-You have to use the stat command as there is no action command - I guess the interns wrote this one and didn't use `/-action`.
+You can set the value of a solo button with
 ```
 /-stat/solosw/<id>
 [
@@ -24,6 +25,7 @@ You have to use the stat command as there is no action command - I guess the int
   }
 ]
 ```
+You have to use the stat command as there is no action command - I guess the interns wrote this one and didn't use `/-action`.
 
 # Params
 - `<id>` is a number for selecting which solo button
