@@ -19,11 +19,14 @@ This will respond with
 ```
 You can set the value of a solo button with
 
-/-stat/solosw/<id>
+/ch/<id>/mix/on
+/auxin/<id>/mix/on
+/bus/<id>/mix/on
+/fxrtn/<id>/mix/on
 [
   {
     "type":"i",
-    "value": <on/off>
+    "value":1 // {MUTE ON, MUTE OFF}, int with value 0 or 1 
   }
 ]
 ```
