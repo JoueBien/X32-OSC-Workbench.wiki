@@ -5,14 +5,15 @@ You may wish to convert to floats or doubles as a secondary step.
 // Split on new line
 // the row the array gets converted into an array - we separate values on space
 // then each row get's empty values removed
-``.split(`\n`).map((line) => {
+// We also need to strip .00 and .05 for the display values.
+``.split(`\n`).map((line, index) => {
   const lineItems = line.replaceAll("  ", " ").replaceAll("  ", " ").trim().split(" ");
   return {
-    index: Number(lineItems[0]) - 1,
-    float: Number(lineItems[1]),
-    floatString: lineItems[1],
-    hex: lineItems[2],
-    displayValue: lineItems[3]
+    index: index,
+    float: Number(lineItems[0]),
+    floatString: lineItems[0],
+    hex: lineItems[1],
+    displayValue: lineItems[0].replace(".00", ".0").replace(".50",".0")
   };
 })
 ```
